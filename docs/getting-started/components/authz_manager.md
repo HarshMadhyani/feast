@@ -240,7 +240,7 @@ auth:
 
 `token_file` is read on every request, so token rotation is picked up without rebuilding the client or `FeatureStore`:
 ```yaml
-project: my-project
+project: my_project
 auth:
   type: oidc
   token_file: /var/run/secrets/tokens/oidc-token
@@ -257,7 +257,7 @@ auth_config = OidcClientAuthConfig(
 )
 store = FeatureStore(
     config=RepoConfig(
-        project="my-project",
+        project="my_project",
         registry="data/registry.db",
         provider="local",
         auth=auth_config,
